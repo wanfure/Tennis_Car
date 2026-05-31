@@ -1,0 +1,361 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/OptionsDialog/SelectedPageId/@EntryValue" value="Cpp.Editor" type="string" />
+    <option name="/Default/RiderDebugger/RiderRestoreDecompile/RestoreDecompileSetting/@EntryValue" value="false" type="bool" />
+  </component>
+  <component name="CMakePresetLoader">{
+  &quot;useNewFormat&quot;: true
+}</component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeReloadState">
+    <option name="reloaded" value="true" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated>
+      <config projectName="Tennis_Car" targetName="Tennis_Car" />
+      <config projectName="Tennis_Car" targetName="STM32_Drivers" />
+    </generated>
+  </component>
+  <component name="CMakeSettings" AUTO_RELOAD="true">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="false" CONFIG_NAME="Debug" />
+      <configuration PROFILE_NAME="Debug - Debug" ENABLED="true" FROM_PRESET="true" GENERATION_DIR="$PROJECT_DIR$/build/Debug" />
+      <configuration PROFILE_NAME="Release" ENABLED="false" FROM_PRESET="true" GENERATION_DIR="$PROJECT_DIR$/build/Release" />
+      <configuration PROFILE_NAME="Release - Release" ENABLED="false" FROM_PRESET="true" GENERATION_DIR="$PROJECT_DIR$/build/Release" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="9ba70a52-d380-4972-9523-c4f93a23b0d5" name="更改" comment="R222222" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="EmbeddedSvdWindowState">
+    <option name="columnWidths">
+      <list>
+        <option value="212" />
+        <option value="92" />
+        <option value="1267" />
+      </list>
+    </option>
+    <option name="columnOrder">
+      <list>
+        <option value="名称" />
+        <option value="值" />
+        <option value="描述" />
+      </list>
+    </option>
+    <option name="loadedFiles">
+      <list>
+        <option value="$PROJECT_DIR$/../../../CLion/SVD/en.stm32h7-svd/STM32H7_svd_V2.8/STM32H723.svd" />
+      </list>
+    </option>
+    <option name="nodes">
+      <map>
+        <entry key="STM32H723.svd" value="-E" />
+        <entry key="STM32H723.svd|g:FDCAN" value="-E" />
+        <entry key="STM32H723.svd|p:FDCAN1" value="-E" />
+        <entry key="STM32H723.svd|p:FDCAN1|CAN_TTGTP" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_CCCR" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_CREL" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_DBTP" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_ECR" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_ENDN" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_GFC" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_HPMS" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_IE" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_ILE" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_ILS" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_IR" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_NBTP" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_NDAT1" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_NDAT2" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_PSR" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_RWD" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_RXBC" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_RXESC" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_RXF0A" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_RXF0C" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_RXF0S" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_RXF1A" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_RXF1C" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_RXF1S" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_SIDFC" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TDCR" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TEST" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TOCC" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TOCV" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TSCC" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TSCV" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TTCPT" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TTCSM" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TTCTC" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TTIE" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TTILS" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TTIR" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TTLGT" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TTMLM" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TTOCF" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TTOCN" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TTOST" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TTRMC" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TTTMC" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TTTMK" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TTTS" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TURCF" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TURNA" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TXBAR" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TXBC" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TXBCF" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TXBCIE" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TXBCR" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TXBRP" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TXBTIE" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TXBTO" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TXEFA" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TXEFC" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TXEFS" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TXESC" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_TXFQS" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_XIDAM" value="HC" />
+        <entry key="STM32H723.svd|p:FDCAN1|FDCAN_XIDFC" value="HC" />
+      </map>
+    </option>
+  </component>
+  <component name="ExecutionTargetManager" SELECTED_TARGET="CMakeBuildProfile:Debug - Debug" />
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;wanfure&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/RCEClib/25RC_R2.git&quot;,
+    &quot;accountId&quot;: &quot;24661b0f-f094-469a-a7cf-72e06b40c5aa&quot;
+  }
+}</component>
+  <component name="LiveWatchesService">
+    <columns>
+      <column name="livewatches.column.name.watch" width="262" />
+      <column name="livewatches.column.name.type" width="261" />
+      <column name="livewatches.column.name.value" width="262" />
+      <column name="livewatches.column.name.max" width="261" />
+      <column name="livewatches.column.name.min" width="262" />
+      <column name="livewatches.column.name.changes" width="261" />
+    </columns>
+  </component>
+  <component name="MacroExpansionManager">
+    <option name="directoryName" value="HSVZ4s6h" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2025" />
+    <option name="minorVersion" value="3.4" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3CDdLQH86V5NV49FZTHdu3sIAsW" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "CMake 应用程序.RC_R2.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "OpenOCD 下载并运行.DAPRC_R2.executor": "Run",
+    "OpenOCD 下载并运行.DAPTennis.executor": "Run",
+    "OpenOCD 下载并运行.JLink.executor": "Run",
+    "OpenOCD 下载并运行.RC_R2.executor": "Run",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "RunOnceActivity.west.config.association.type.startup.service": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "D:/STM32CubeMX_Project/Clion/Tennis_Car",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "org.rust.first.attach.projects": "true",
+    "settings.editor.selected.configurable": "CMakeSettings",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\STM32CubeMX_Project\ROBOCON\RC_R2\Core\Hardware" />
+      <recent name="D:\STM32CubeMX_Project\ROBOCON\RC_R2\Core\BSP" />
+    </key>
+  </component>
+  <component name="RunManager" selected="OpenOCD 下载并运行.DAPTennis">
+    <configuration name="STM32_Drivers" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="Tennis_Car" TARGET_NAME="STM32_Drivers" CONFIG_NAME="Debug - Debug">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Tennis_Car" type="CMakeRunConfiguration" factoryName="Application" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="Tennis_Car" TARGET_NAME="Tennis_Car" CONFIG_NAME="Debug - Debug" RUN_TARGET_PROJECT_NAME="Tennis_Car" RUN_TARGET_NAME="Tennis_Car">
+      <method v="2">
+        <option name="com.jetbrains.cidr.execution.CidrBuildBeforeRunTaskProvider$BuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DAPTennis" type="com.jetbrains.cidr.embedded.openocd.conf.type" factoryName="com.jetbrains.cidr.embedded.openocd.conf.factory" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="Tennis_Car" TARGET_NAME="Tennis_Car" version="1" RUN_TARGET_PROJECT_NAME="Tennis_Car" RUN_TARGET_NAME="Tennis_Car">
+      <openocd version="1" gdb-port="3333" telnet-port="4444" board-config="D:\CLion\DAP\stm32h7_daplink.cfg" reset-type="INIT" download-type="UPDATED_ONLY">
+        <debugger kind="GDB" isBundled="true" />
+      </openocd>
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="Tennis" type="com.jetbrains.cidr.embedded.openocd.conf.type" factoryName="com.jetbrains.cidr.embedded.openocd.conf.factory" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="RC_R2" TARGET_NAME="RC_R2" version="1" RUN_TARGET_PROJECT_NAME="RC_R2" RUN_TARGET_NAME="RC_R2">
+      <openocd version="1" gdb-port="3333" telnet-port="4444" board-config="D:\CLion\DevEnv\stm32h7_stlink.cfg" reset-type="INIT" download-type="UPDATED_ONLY">
+        <debugger kind="GDB" isBundled="true" />
+      </openocd>
+      <method v="2">
+        <option name="CLION.COMPOUND.BUILD" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="CMake 应用程序.Tennis_Car" />
+      <item itemvalue="CMake 应用程序.STM32_Drivers" />
+      <item itemvalue="OpenOCD 下载并运行.DAPTennis" />
+      <item itemvalue="OpenOCD 下载并运行.Tennis" />
+    </list>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="9ba70a52-d380-4972-9523-c4f93a23b0d5" name="更改" comment="" />
+      <created>1775924018075</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1775924018075</updated>
+      <workItem from="1775924019247" duration="5019000" />
+      <workItem from="1775967053175" duration="396000" />
+      <workItem from="1775976390805" duration="5488000" />
+      <workItem from="1775987253007" duration="5308000" />
+      <workItem from="1776003721541" duration="4960000" />
+      <workItem from="1776010536763" duration="667000" />
+      <workItem from="1776011216964" duration="362000" />
+      <workItem from="1776011601990" duration="364000" />
+      <workItem from="1776012020883" duration="467000" />
+      <workItem from="1776014650638" duration="1116000" />
+      <workItem from="1776056668696" duration="8408000" />
+      <workItem from="1776142768725" duration="2047000" />
+      <workItem from="1776220128148" duration="3673000" />
+      <workItem from="1776242037091" duration="13893000" />
+      <workItem from="1776263886531" duration="4032000" />
+      <workItem from="1776315510239" duration="23706000" />
+      <workItem from="1776347702277" duration="617000" />
+      <workItem from="1776412904466" duration="348000" />
+      <workItem from="1776413357801" duration="1918000" />
+      <workItem from="1776420157589" duration="1209000" />
+      <workItem from="1776434335841" duration="141000" />
+      <workItem from="1776451235560" duration="609000" />
+      <workItem from="1776493583327" duration="1260000" />
+      <workItem from="1776577174822" duration="1452000" />
+      <workItem from="1776588139895" duration="6326000" />
+      <workItem from="1776667600116" duration="3532000" />
+      <workItem from="1776772361730" duration="632000" />
+      <workItem from="1776777091373" duration="215000" />
+      <workItem from="1776826022356" duration="11000" />
+      <workItem from="1777658400438" duration="2965000" />
+      <workItem from="1777708522460" duration="13416000" />
+      <workItem from="1777733573490" duration="5888000" />
+      <workItem from="1777798185834" duration="3034000" />
+      <workItem from="1777909085874" duration="354000" />
+      <workItem from="1777976323711" duration="10000" />
+      <workItem from="1779693332366" duration="981000" />
+      <workItem from="1779696991319" duration="4010000" />
+      <workItem from="1779955939837" duration="1164000" />
+      <workItem from="1779957458776" duration="1874000" />
+      <workItem from="1779960999294" duration="11076000" />
+      <workItem from="1780048041017" duration="15341000" />
+      <workItem from="1780133188868" duration="12244000" />
+      <workItem from="1780207558780" duration="35818000" />
+    </task>
+    <task id="LOCAL-00001" summary="初始化，更新底盘">
+      <option name="closed" value="true" />
+      <created>1776011889324</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1776011889324</updated>
+    </task>
+    <task id="LOCAL-00002" summary="R222222">
+      <option name="closed" value="true" />
+      <created>1776684736822</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1776684736822</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VCPKGProject">
+    <isAutomaticCheckingOnLaunch value="false" />
+    <isAutomaticFoundErrors value="true" />
+    <isAutomaticReloadCMake value="true" />
+    <isAutomaticBootstrapAfterUpdate value="false" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="初始化，更新底盘" />
+    <MESSAGE value="R222222" />
+    <option name="LAST_COMMIT_MESSAGE" value="R222222" />
+  </component>
+  <component name="XDebuggerManager">
+    <watches-manager>
+      <configuration name="com.jetbrains.cidr.embedded.openocd.conf.type">
+        <watch expression="format" language="C++" />
+      </configuration>
+    </watches-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
